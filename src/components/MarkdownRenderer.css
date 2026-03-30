@@ -1,0 +1,120 @@
+.markdown-renderer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1a1a2e;
+  word-wrap: break-word;
+}
+
+.markdown-renderer h1,
+.markdown-renderer h2,
+.markdown-renderer h3,
+.markdown-renderer h4,
+.markdown-renderer h5,
+.markdown-renderer h6 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.markdown-renderer h1 { font-size: 2em; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3em; }
+.markdown-renderer h2 { font-size: 1.5em; border-bottom: 1px solid #e0e0e0; padding-bottom: 0.3em; }
+.markdown-renderer h3 { font-size: 1.25em; }
+
+.markdown-renderer p {
+  margin: 0 0 1em;
+}
+
+.markdown-renderer a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+.markdown-renderer a:hover {
+  text-decoration: underline;
+}
+
+.markdown-renderer blockquote {
+  margin: 0 0 1em;
+  padding: 0.5em 1em;
+  border-left: 4px solid #d0d7de;
+  color: #57606a;
+  background: #f6f8fa;
+}
+
+.markdown-renderer pre {
+  padding: 1em;
+  overflow-x: auto;
+  background: #f6f8fa;
+  border-radius: 6px;
+  font-size: 0.875em;
+  line-height: 1.5;
+  margin: 0 0 1em;
+}
+
+.markdown-renderer code {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.875em;
+}
+
+.markdown-renderer :not(pre) > code {
+  padding: 0.2em 0.4em;
+  background: #eff1f3;
+  border-radius: 4px;
+}
+
+.markdown-renderer ul,
+.markdown-renderer ol {
+  margin: 0 0 1em;
+  padding-left: 2em;
+}
+
+.markdown-renderer li + li {
+  margin-top: 0.25em;
+}
+
+.markdown-renderer table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0 0 1em;
+}
+
+.markdown-renderer th,
+.markdown-renderer td {
+  border: 1px solid #d0d7de;
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+
+.markdown-renderer th {
+  background: #f6f8fa;
+  font-weight: 600;
+}
+
+.markdown-renderer hr {
+  border: none;
+  border-top: 1px solid #d0d7de;
+  margin: 1.5em 0;
+}
+
+.markdown-renderer img {
+  max-width: 100%;
+  height: auto;
+}
+
+.image-placeholder {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.5em 0.75em;
+  background: #f6f8fa;
+  border: 1px dashed #d0d7de;
+  border-radius: 4px;
+  color: #57606a;
+  font-size: 0.875em;
+}

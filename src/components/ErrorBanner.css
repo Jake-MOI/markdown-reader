@@ -1,0 +1,23 @@
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  background-color: #fff3cd;
+  border: 1px solid #ffc107;
+  color: #664d03;
+  margin: 12px auto;
+  max-width: 800px;
+}
+
+.error-banner-icon {
+  flex-shrink: 0;
+  font-size: 1.1em;
+}
+
+.error-banner-message {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
